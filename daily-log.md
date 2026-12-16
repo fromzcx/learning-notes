@@ -517,3 +517,5 @@ Git 学习：`git log --oneline` 可以把提交历史压缩成一行一条，�
 
 ## 2026-12-16 — 下午
 - 2026-12-16 下午：Python 学习：在 `@dataclass` 里给列表、字典等可变默认值要用 `field(default_factory=list)`，这样每个实例都会拿到自己独立的空列表，而不是共享同一个对象。
+
+- 2026-12-16 下午：Git 学习：`git cat-file -t <对象哈希>` 能查看某个对象到底是 commit、tree 还是 blob，排查引用指向时可以先确认对象类型。
