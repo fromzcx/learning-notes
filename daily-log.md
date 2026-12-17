@@ -537,3 +537,4 @@ Git 学习：`git log --oneline` 可以把提交历史压缩成一行一条，�
 ## 2026-12-17 — 下午
 
 - 2026-12-17 下午：Python 学习：`str.isdecimal()` 只对能直接用来构造十进制整数的字符返回真，比 `isdigit()` 更严格，校验纯数字输入时更可靠。
+- 2026-12-17 下午：Git 学习：`git symbolic-ref --short HEAD` 可以打印当前分支名，写脚本判断所在分支时比解析 `git branch` 输出更稳妥。
