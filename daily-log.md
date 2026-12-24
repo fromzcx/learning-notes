@@ -652,3 +652,5 @@ Git 学习：`git log --oneline` 可以把提交历史压缩成一行一条，�
 ## 2026-12-24 — 上午
 
 - 2026-12-24 上午：Python 学习：`math.factorial(5)`直接返回 5 的阶乘 120，参数须为非负整数，计算排列组合时可直接调用而不用手写循环。
+
+- 2026-12-24 上午：Git 学习：`git config --global init.defaultBranch main`把以后新建仓库的默认分支名设为 main，避免每次初始化后再手动改名。
