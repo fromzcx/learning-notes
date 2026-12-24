@@ -664,3 +664,4 @@ Git 学习：`git log --oneline` 可以把提交历史压缩成一行一条，�
 - 2026-12-24 下午：Git 学习：`git bundle create repo.bundle --all`能把仓库历史打包成单个文件离线传递，对方可用`git clone repo.bundle`像普通仓库一样克隆。
 - 2026-12-24 下午：命令行学习：`csplit -f part- log.txt '/^ERROR/' '{*}'`按匹配行把大文件切成多个小文件，适合把日志按错误段落拆开逐段查看。
 - 2026-12-24 下午：算法学习：Kosaraju 算法求强连通分量先在原图做 DFS 记录完成顺序，再按逆序在反图上 DFS，每棵搜索树就是一个强连通分量，复杂度 O(V+E)。
+- 2026-12-24 下午：Python 学习：`itertools.batched(range(7), 3)`把可迭代对象按每组 3 个切成元组批次，最后一批可少于 3 个，适合分批处理数据。
