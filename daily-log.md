@@ -689,3 +689,4 @@ Git 学习：`git log --oneline` 可以把提交历史压缩成一行一条，�
 ## 2026-12-26 — 上午
 
 - 2026-12-26 上午：Python 学习：`statistics.pstdev([2, 4, 4, 6])`计算总体标准差，分母用数据个数 N；若数据只是样本，应改用`statistics.stdev`以 N-1 修正偏差。
+- 2026-12-26 上午：Git 学习：`git commit --fixup=<提交>`会生成一个标记为 fixup 的修正提交，之后运行`git rebase -i --autosquash`即可自动把它并入目标提交，适合整理本地历史。
