@@ -770,3 +770,4 @@ Git 学习：`git log --oneline` 可以把提交历史压缩成一行一条，�
 
 - 2026-12-30 上午：Python 学习：`statistics.variance([2, 4, 6])`返回样本方差 4，分母用 n-1 而非 n，适合用样本估计总体离散程度时使用。
 - 2026-12-30 上午：Git 学习：`git for-each-ref --format='%(refname:short) %(objectname:short)' refs/heads/`能按自定义格式列出本地分支及对应提交，适合写脚本批量检查分支状态。
+- 2026-12-30 上午：命令行学习：`hexdump -C file.bin | head`以十六进制加 ASCII 并排显示二进制内容，排查文件头或编码问题时比直接 cat 更清楚。
