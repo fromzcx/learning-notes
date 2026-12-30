@@ -772,3 +772,4 @@ Git 学习：`git log --oneline` 可以把提交历史压缩成一行一条，�
 - 2026-12-30 上午：Git 学习：`git for-each-ref --format='%(refname:short) %(objectname:short)' refs/heads/`能按自定义格式列出本地分支及对应提交，适合写脚本批量检查分支状态。
 - 2026-12-30 上午：命令行学习：`hexdump -C file.bin | head`以十六进制加 ASCII 并排显示二进制内容，排查文件头或编码问题时比直接 cat 更清楚。
 - 2026-12-30 上午：算法学习：三分查找适用于单峰函数，每轮取两个三等分点比较函数值并舍弃一侧区间，迭代足够多轮后中点即近似极值位置。
+- 2026-12-30 上午：Python 学习：`OrderedDict.move_to_end(key)`把已有键移到末尾，配合 `popitem(last=False)`即可实现 LRU 缓存的最近使用顺序维护。
